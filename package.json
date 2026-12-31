@@ -1,0 +1,1 @@
+{"name":"game-machine","version":"1.0.0","private":true,"scripts":{"build":"node -e \"console.log('Static site ready for GitHub Pages')\""}}
