@@ -1,0 +1,1 @@
+(()=>{'use strict';if('serviceWorker'in navigator&&location.protocol!=='file:'){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}const card=document.querySelector('.game-card');card?.addEventListener('pointerdown',()=>card.classList.add('pressed'));})();
